@@ -135,6 +135,69 @@
           "sha256": "585d8bdb122d473cca286651edf7d22b502f498cc77a6cf7c8ca4f054298a4da"
         }
       ]
+    },
+    {
+      "language": "pl",
+      "folder": "Polish",
+      "version": "1.0.46902-pl-neural-r1",
+      "files": [
+        {
+          "name": "3281192900.bytes",
+          "size": 12029044,
+          "sha256": "c9f5f9b538040b205658b354d69145a069376b6f8355f3a2a8be0c17f76be9ab",
+          "compression": "gzip",
+          "packed_size": 4194544,
+          "packed_sha256": "a6e75a829c9ee466257350bb898e6c04bf7db13feae6a429ade75018dc4ec2f8",
+          "parts": [
+            {
+              "size": 524288,
+              "sha256": "031cc939d36e985e6777fb05dbcbf57c3043511b1385e83750b06978ec9d033a"
+            },
+            {
+              "size": 524288,
+              "sha256": "8d1c9a84a8c87dec30c564b5b5dd5b0223efb29927552ecc4c07141e19623698"
+            },
+            {
+              "size": 524288,
+              "sha256": "bd1404314ae02888439db098d2648161576be338013698492103d54b2dcb667d"
+            },
+            {
+              "size": 524288,
+              "sha256": "1fbf0d4c6f02b26277fa26ab155959c1c950f8aa8edc882b5c08d50c3e07c0e3"
+            },
+            {
+              "size": 524288,
+              "sha256": "608d6801e3156514f884036b77b9f56de0de70b9d40f2a1d742aa3c1eef01fdf"
+            },
+            {
+              "size": 524288,
+              "sha256": "676ebea6ed9f844131f8719a43df33963cb3d869e3a6feb20d870372d578cf6a"
+            },
+            {
+              "size": 524288,
+              "sha256": "353653221874cfd74d2a45ef6e0a76c68cdf5b537eeb57c380eac10fa0c7f735"
+            },
+            {
+              "size": 524288,
+              "sha256": "400de11902605628ce546d27740097383d6dc063b368e0e866bc967b55e0651b"
+            },
+            {
+              "size": 240,
+              "sha256": "19287fa499a633e4546d7eafd5639731b2d5ba18e361c43b1cb3807c1188fe2f"
+            }
+          ]
+        },
+        {
+          "name": "283164427.bytes",
+          "size": 11,
+          "sha256": "585d8bdb122d473cca286651edf7d22b502f498cc77a6cf7c8ca4f054298a4da"
+        },
+        {
+          "name": "3010727443.bytes",
+          "size": 11,
+          "sha256": "585d8bdb122d473cca286651edf7d22b502f498cc77a6cf7c8ca4f054298a4da"
+        }
+      ]
     }
   ]
 }
