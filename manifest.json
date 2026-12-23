@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "game": "bpsr",
+  "packages": [
+    {
+      "language": "ru",
+      "version": "1.0.46902-r1",
+      "files": [
+        {
+          "name": "3281192900.bytes",
+          "size": 19334670,
+          "sha256": "c64475ed1dacf7877539940d4c1b2c070027da120cbbc95c89f61596b6fcf849",
+          "compression": "gzip",
+          "packed_size": 4903278,
+          "packed_sha256": "1cde19695a54ae7f02cd8e968d67fc20a2b35fd407cd7ac8dec309c9d2cb30b9",
+          "parts": [
+            {
+              "size": 524288,
+              "sha256": "031cc939d36e985e6777fb05dbcbf57c3043511b1385e83750b06978ec9d033a"
+            },
+            {
+              "size": 524288,
+              "sha256": "7965cc358fc4b6b0ad4abe76eac3ff9ad282a2d0698dec23cc2f9b6b13f1525c"
+            },
+            {
+              "size": 524288,
+              "sha256": "3a318d84a00caeaeb41fb01e47a3ceba7a96cdcca747afc4e32a13cee6882444"
+            },
+            {
+              "size": 524288,
+              "sha256": "ef613934a2f60a04f530d069e4e62ef51dfa31f00fd0a1408b3148bf3a90417c"
+            },
+            {
+              "size": 524288,
+              "sha256": "44d07f4eed929b912581a0573c5371f0476e994bf1fa757d9092cd98f6b4fb59"
+            },
+            {
+              "size": 524288,
+              "sha256": "3da7be61afb0c62d0135378d81c15a6d2ef535ec91ce7b7ac27ffbe829b4fcfa"
+            },
+            {
+              "size": 524288,
+              "sha256": "46b1f124ab8f23b349ec1f1b9da74412ca52b25bc13d491825b162ea6839c203"
+            },
+            {
+              "size": 524288,
+              "sha256": "29355fce323b92a9f8f490b8f575531a18dcb0e81f4aae16a28c85348076c188"
+            },
+            {
+              "size": 524288,
+              "sha256": "25ef1539ff9593c6c15f382425490c83089cb7b57961e662e326a1d540577144"
+            },
+            {
+              "size": 184686,
+              "sha256": "7798d555c017b0ccf76987c4cf9b2c374ef876d3b88eb6ce64cc3f387b9abf9d"
+            }
+          ]
+        },
+        {
+          "name": "283164427.bytes",
+          "size": 11,
+          "sha256": "585d8bdb122d473cca286651edf7d22b502f498cc77a6cf7c8ca4f054298a4da"
+        },
+        {
+          "name": "3010727443.bytes",
+          "size": 11,
+          "sha256": "585d8bdb122d473cca286651edf7d22b502f498cc77a6cf7c8ca4f054298a4da"
+        }
+      ],
+      "folder": "Russian"
+    }
+  ]
+}
