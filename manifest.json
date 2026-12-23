@@ -68,6 +68,73 @@
         }
       ],
       "folder": "Russian"
+    },
+    {
+      "language": "uk",
+      "folder": "Ukrainian",
+      "version": "1.0.46902-uk-neural-r1",
+      "files": [
+        {
+          "name": "3281192900.bytes",
+          "size": 18605760,
+          "sha256": "0f4124e52d5f495e61d445e019cb96d827a5718875f38f74c4f430a43dc9d4d2",
+          "compression": "gzip",
+          "packed_size": 4915849,
+          "packed_sha256": "10d0394aca972a9fb7c1f2bf43c4ecec0500a14b0b9a54d135369d51bcde5783",
+          "parts": [
+            {
+              "size": 524288,
+              "sha256": "031cc939d36e985e6777fb05dbcbf57c3043511b1385e83750b06978ec9d033a"
+            },
+            {
+              "size": 524288,
+              "sha256": "4b9e3071189b604be24a3350af131f1d66387f3e595f0d218027dc921005285c"
+            },
+            {
+              "size": 524288,
+              "sha256": "207a9eccd101a7412b2acd47dfd6d40ad14ea87284fc737cd42d175847891bf8"
+            },
+            {
+              "size": 524288,
+              "sha256": "dccf393dfb6b61327f48e5d67ecda45d3c1e1ed46355da26290dc4fc81f4024a"
+            },
+            {
+              "size": 524288,
+              "sha256": "53c8fad6fb9c5224b5435fcae11a11d681aceae6632d260fc7cb431375ce19e9"
+            },
+            {
+              "size": 524288,
+              "sha256": "23154c13ddf89f46676441204f6cc8a03b9e3d389ad536878c55e3b3905f4f89"
+            },
+            {
+              "size": 524288,
+              "sha256": "179f756a1a5ce031908250d26366cbc39ed74298aeae4bac92536277b48438c5"
+            },
+            {
+              "size": 524288,
+              "sha256": "58dd267335cfa78f3a5c40d5089d09ceea16a05a94affb462cf8a27f7132bc3d"
+            },
+            {
+              "size": 524288,
+              "sha256": "ed89e2b27f3a00958c98aab58404a07daccae6c5a49d6aa1d0193b7fba2a6ee6"
+            },
+            {
+              "size": 197257,
+              "sha256": "ac26da41c78ded2da669fe5cd3dcc063c907fe9fa8478dbad5b0ac32fe26b5f8"
+            }
+          ]
+        },
+        {
+          "name": "283164427.bytes",
+          "size": 11,
+          "sha256": "585d8bdb122d473cca286651edf7d22b502f498cc77a6cf7c8ca4f054298a4da"
+        },
+        {
+          "name": "3010727443.bytes",
+          "size": 11,
+          "sha256": "585d8bdb122d473cca286651edf7d22b502f498cc77a6cf7c8ca4f054298a4da"
+        }
+      ]
     }
   ]
 }
