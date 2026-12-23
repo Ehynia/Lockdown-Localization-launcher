@@ -1,18 +1,11 @@
-# Lockdown Localization — пакеты переводов
+# Lockdown Localization
 
-Содержимое этого архива предназначено для публикации в корне ветки **main** репозитория [Ehynia/Lockdown-Localization-launcher](https://github.com/Ehynia/Lockdown-Localization-launcher). В архиве уже есть русский пакет из текущей сборки 1.15 и manifest.json с размерами и SHA-256 каждого файла.
+An independent community localization project for games.
 
-## Первое размещение
+## Supported games
 
-Распакуйте архив. Через GitHub → Add file → Upload files загрузите **содержимое**, а не сам ZIP: manifest.json, translations/, build_manifest.py, README.md. Сохраните изменения в main. В пустом репозитории сначала создайте эту ветку при первой загрузке.
+**Blue Protocol: Star Resonance** — Russian localization.
 
-Лаунчер проверяет https://raw.githubusercontent.com/Ehynia/Lockdown-Localization-launcher/main/manifest.json. Если репозиторий пуст или недоступен, работает встроенный русский пакет / последний проверенный кэш.
+The launcher helps players install, update and verify translations for Steam and standalone clients. More languages and games are planned.
 
-## Следующее обновление
-
-1. Создайте translations/BPSR/ru/НОВАЯ-ВЕРСИЯ/ и положите туда три файла .bytes. Не изменяйте файлы опубликованной версии.
-2. Выполните в папке репозитория python build_manifest.py ru НОВАЯ-ВЕРСИЯ (Python нужен только для публикации, не для лаунчера).
-3. Выложите новую папку и обновлённый manifest.json в одном коммите. Для другого языка подставьте его код (uk, pl, cs, it, tr, nl, vi, ar).
-4. Лаунчер обнаружит обновление при следующем запуске или очередной фоновой проверке. Он скачивает только отличающиеся/отсутствующие файлы выбранного пакета, проверяет размер и SHA-256 и сохраняет локальную копию. Игровые файлы изменяются только по кнопке «Установить»/«Обновить» с подтверждением.
-
-Не храните токены или секретные данные в публичном репозитории. Полные официальные клиенты не нужны. Важно, чтобы публикуемые переводы могли быть законно распространены.
+This is an unofficial fan project and is not affiliated with the game’s developers or publishers.
