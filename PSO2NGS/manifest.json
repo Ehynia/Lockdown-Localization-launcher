@@ -6,27 +6,27 @@
   "packages": [
     {
       "language": "ru",
-      "version": "0.58",
+      "version": "0.59",
       "files": [
         {
           "name": "translations.json",
-          "size": 4537928,
-          "sha256": "ee58996a629c0ab2827050e0c7b5a3fc5680a85a01c2e5442d19ebc1a24e28db",
+          "size": 4422967,
+          "sha256": "47f58146d974d9b15ff0ce8b366c33dadc5caeb1e72ef98d678289f827510a52",
           "compression": "gzip",
-          "packed_size": 1084682,
-          "packed_sha256": "60e8505f8a1a6ec3dc70769a377c256e24caf3aafbcf571356942e3e5094a0a2",
+          "packed_size": 1082112,
+          "packed_sha256": "4b94c7847a3ff4347f66b1d3a9505c39b410ade66a8c40f7dbae20a9095dcec4",
           "parts": [
             {
               "size": 524288,
-              "sha256": "092ca8e797989e4b7cec5561aa12ebee8cc7c052a6feb2468893740344222580"
+              "sha256": "959926c212cd02c3b8c729ad1921d305ceb0f3a5cc75a160546be60aea23407a"
             },
             {
               "size": 524288,
-              "sha256": "eb5df8e468e592e3dfb8e4b40e96c724ba178c3ec57411a3cddea6e9f434cae3"
+              "sha256": "f136d44888c3aa500ffff0c9a999e72a4bf603583c17dad61969cfaaa3b0a76a"
             },
             {
-              "size": 36106,
-              "sha256": "8536cf0c80c0a2a6a09fa30d046b12da4d58bbc44430ee85b86d3036bd770676"
+              "size": 33536,
+              "sha256": "acfaa447b7e22727a3edda7ef74e34343f18c84ea03ca1206d523483f59e1726"
             }
           ]
         },
