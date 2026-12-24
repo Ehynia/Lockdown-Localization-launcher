@@ -1,11 +1,37 @@
 # Lockdown Localization
 
-An independent community localization project for games.
+**Fan localization launcher for Blue Protocol: Star Resonance (BPSR).**
 
-## Supported games
+Install and update community language patches for the Steam and standalone Windows versions of the game.
 
-**Blue Protocol: Star Resonance** — Russian localization.
+## Download
 
-The launcher helps players install, update and verify translations for Steam and standalone clients. More languages and games are planned.
+[Download Lockdown Localization for Windows](https://github.com/Ehynia/Lockdown-Localization-launcher/releases/latest)
 
-This is an unofficial fan project and is not affiliated with the game’s developers or publishers.
+Extract the archive, run the launcher, select your language and install the patch. The launcher can detect installed game clients and check for translation updates.
+
+## Available languages
+
+- 🇷🇺 **Русский** — [Russian localization](Russian/)
+- 🇺🇦 **Українська** — [Ukrainian localization](Ukrainian/)
+- 🇵🇱 **Polski** — [Polish localization](Polish/)
+
+These community translations are actively being improved. More languages and games are planned.
+
+## Русификатор Blue Protocol: Star Resonance
+
+Lockdown Localization позволяет установить русский язык в Blue Protocol: Star Resonance без ручной замены файлов. Поддерживаются Steam и отдельный клиент игры. Скачать русификатор можно через лаунчер по ссылке выше.
+
+## Українська локалізація
+
+Український переклад Blue Protocol: Star Resonance доступний у лаунчері Lockdown Localization.
+
+## Polskie spolszczenie
+
+Spolszczenie Blue Protocol: Star Resonance jest dostępne w launcherze Lockdown Localization.
+
+This is an unofficial fan project, not affiliated with the game’s developers or publishers.
+
+---
+
+**Search / Поисковые запросы:** Blue Protocol: Star Resonance русификатор, BPSR русский язык, Блю Протокол Стар Резонанс русский перевод, скачать русификатор Blue Protocol, BPSR українська локалізація, Blue Protocol Star Resonance spolszczenie, BPSR translation patch, Lockdown Localization launcher.
