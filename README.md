@@ -10,7 +10,7 @@ Install and update community language patches for the Steam and standalone Windo
 
 [Download Lockdown Localization for Windows](https://github.com/Ehynia/Lockdown-Localization-launcher/releases/latest)
 
-Extract the archive, run the launcher, select your language and install the patch. The launcher can detect installed game clients and check for translation updates.
+Extract the archive, run the launcher, select your language and install the patch. [Launcher source code](Source/) is available in this repository. The launcher can detect installed game clients and check for translation updates.
 
 ## Blue Protocol: Star Resonance — available languages
 
@@ -23,7 +23,7 @@ These community translations are actively being improved. More languages and gam
 ## Phantasy Star Online 2: New Genesis
 
 - 🇷🇺 **Русский** — Russian localization based on ARKS v0.58, for Global Steam.
-- [Download version 1.27 (preview)](https://github.com/Ehynia/Lockdown-Localization-launcher/releases/tag/v1.27).
+- [Download version 1.28 (preview)](https://github.com/Ehynia/Lockdown-Localization-launcher/releases/tag/v1.28).
 
 Русификатор PSO2: New Genesis доступен в предварительной версии Lockdown Localization. Перевод неполный; совместимость с последними обновлениями клиента проверяется.
 
