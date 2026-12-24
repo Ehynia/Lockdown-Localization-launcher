@@ -1,6 +1,6 @@
 # Lockdown Localization
 
-**Fan localization launcher for Blue Protocol: Star Resonance (BPSR) and Phantasy Star Online 2: New Genesis (preview).**
+**Fan localization launcher for Blue Protocol: Star Resonance (BPSR) and Phantasy Star Online 2: New Genesis (experimental).**
 
 Install and update community language patches for the Steam and standalone Windows versions of the game.
 
@@ -22,10 +22,10 @@ These community translations are actively being improved. More languages and gam
 
 ## Phantasy Star Online 2: New Genesis
 
-- 🇷🇺 **Русский** — Russian localization based on ARKS v0.58, for Global Steam.
-- [Download version 1.28 (preview)](https://github.com/Ehynia/Lockdown-Localization-launcher/releases/tag/v1.28).
+- 🇷🇺 **Русский** — Russian localization based on ARKS, for Global Steam (experimental).
+- [Download version 1.29](https://github.com/Ehynia/Lockdown-Localization-launcher/releases/tag/v1.29).
 
-Русификатор PSO2: New Genesis доступен в предварительной версии Lockdown Localization. Перевод неполный; совместимость с последними обновлениями клиента проверяется.
+Русификатор PSO2: New Genesis доступен в Lockdown Localization как экспериментальная ветка. При её выборе лаунчер покажет окно подтверждения.
 
 ## Русификатор Blue Protocol: Star Resonance
 

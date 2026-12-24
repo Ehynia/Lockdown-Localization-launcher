@@ -42,6 +42,7 @@ pub fn tr(lang:usize,key:usize)->&'static str {
 #[cfg(test)]mod tests{
  use super::*;
  #[test]fn patch_menu_is_only_fan_translations(){let list:Vec<_>=patch_indices().collect();assert_eq!(list.len(),9);assert_eq!(list[0],0);for (row,i) in list.into_iter().enumerate(){assert!(matches!(LANGS[i].kind,Kind::Ready|Kind::Planned));assert_eq!(patch_from_row(row),Some(i));assert_eq!(patch_row(i),row);assert_eq!(patch_from_saved(LANGS[i].code),i);}for code in ["en","de","fr","es-ES","es-419","pt-BR","pt-PT","zh-Hans","ja","ko"]{assert_eq!(patch_from_saved(code),0);}assert_eq!(patch_from_row(9),None);}
- #[test]fn all_languages_have_all_strings(){for l in 0..LANGS.len(){for k in 0..62{assert!(!tr(l,k).is_empty(),"{} {k}",LANGS[l].code)}}
+ #[test]fn experimental_ps_confirmation_is_localized(){for l in 0..LANGS.len(){assert!(tr(l,62).contains("PSO2: New Genesis"));assert!(!tr(l,62).is_empty());assert_ne!(tr(l,59),tr(l,62));assert_ne!(tr(l,60),tr(l,62));}}
+ #[test]fn all_languages_have_all_strings(){for l in 0..LANGS.len(){for k in 0..63{assert!(!tr(l,k).is_empty(),"{} {k}",LANGS[l].code)}}
  assert_eq!(LANGS.iter().filter(|l|l.kind==Kind::Ready).count(),1);}
 }

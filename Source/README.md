@@ -10,7 +10,7 @@ cargo build --release --locked
 The build embeds the PSO2 patch engine from `backend/` and the launcher icon. Translation packages are downloaded separately from the project repository and verified with SHA-256. No commercial game binaries or translation dictionaries are bundled with the source.
 
 ## Compatibility
-PSO2 support uses the ARKS v0.58 Global Steam localization. The installed client must contain compatible ICE v4 resources and an Oodle decoder from the game. If absent, the user's original verified ARKS `oo2core_8_win64_.dll` can be placed next to the executable; it is not redistributed here. A compatible user-selected Cyrillic TTF/OTF is required. Restore earlier patches before installing. Login-menu coverage and compatibility with new client updates are not guaranteed. Backups and state are isolated by game installation.
+PSO2 support is experimental and uses ARKS Global Steam localization. The launcher asks for confirmation once per session when opening the PSO2 branch. The installed client must contain compatible ICE v4 resources and an Oodle decoder from the game. If absent, the user's original verified ARKS `oo2core_8_win64_.dll` can be placed next to the executable; it is not redistributed here. A compatible user-selected Cyrillic TTF/OTF is required. Restore earlier patches before installing. Login-menu coverage and compatibility with new client updates are not guaranteed. Backups and state are isolated by game installation.
 
 Game names and artwork belong to their respective owners. This is an unofficial fan project.
 
