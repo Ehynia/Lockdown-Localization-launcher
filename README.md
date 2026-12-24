@@ -4,6 +4,8 @@
 
 Install and update community language patches for the Steam and standalone Windows versions of the game.
 
+![Lockdown Localization launcher in Blue Protocol: Star Resonance](images/launcher-preview.webp)
+
 ## Download
 
 [Download Lockdown Localization for Windows](https://github.com/Ehynia/Lockdown-Localization-launcher/releases/latest)
