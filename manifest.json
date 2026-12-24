@@ -4,7 +4,7 @@
   "packages": [
     {
       "language": "ru",
-      "version": "1.0.46902-r21",
+      "version": "1.0.46902-r22",
       "files": [
         {
           "name": "3281192900.bytes",
@@ -72,7 +72,7 @@
     {
       "language": "uk",
       "folder": "Ukrainian",
-      "version": "1.0.46902-uk-neural-r21",
+      "version": "1.0.46902-uk-neural-r22",
       "files": [
         {
           "name": "3281192900.bytes",
@@ -139,7 +139,7 @@
     {
       "language": "pl",
       "folder": "Polish",
-      "version": "1.0.46902-pl-neural-r21",
+      "version": "1.0.46902-pl-neural-r22",
       "files": [
         {
           "name": "3281192900.bytes",
