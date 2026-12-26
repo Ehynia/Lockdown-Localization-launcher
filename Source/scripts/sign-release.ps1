@@ -21,7 +21,7 @@ $engineDir = Join-Path (Get-Location) 'target\signing'
 New-Item -ItemType Directory -Force $engineDir | Out-Null
 $engine = Join-Path $engineDir 'Pso2Patch.exe'
 $csc = Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
-& $csc /nologo /optimize+ /target:exe /platform:x64 "/out:$engine" backend/Pso2Engine.cs backend/ArchiveTransaction.cs backend/Pso2Cli.cs
+& $csc /nologo /optimize+ /target:exe /platform:x64 "/out:$engine" backend\Pso2Engine.cs backend\ArchiveTransaction.cs backend\Pso2Cli.cs
 if ($LASTEXITCODE -ne 0) { throw 'PSO2 backend compile failed.' }
 Sign-File $engine
 $env:PSO2_ENGINE_EXE = $engine

@@ -12,7 +12,8 @@ fn main(){
  }else{
   let windows=PathBuf::from(env::var_os("WINDIR").expect("On non-Windows, set PSO2_ENGINE_EXE to the compiled .NET Framework x64 backend"));
   let compiler=windows.join("Microsoft.NET/Framework64/v4.0.30319/csc.exe");
-  let status=Command::new(compiler).args(["/nologo","/optimize+","/target:exe","/platform:x64"]).arg(format!("/out:{}",engine.display())).args(["backend/Pso2Engine.cs","backend/ArchiveTransaction.cs","backend/Pso2Cli.cs"]).status().expect(".NET Framework compiler not available");
+  let source=PathBuf::from(env::var_os("CARGO_MANIFEST_DIR").unwrap()).join("backend");
+  let status=Command::new(compiler).args(["/nologo","/optimize+","/target:exe","/platform:x64"]).arg(format!("/out:{}",engine.display())).arg(source.join("Pso2Engine.cs")).arg(source.join("ArchiveTransaction.cs")).arg(source.join("Pso2Cli.cs")).status().expect(".NET Framework compiler not available");
   assert!(status.success(),"PSO2 backend compile failed");
  }
  let icon=PathBuf::from(env::var_os("CARGO_MANIFEST_DIR").unwrap()).join("assets/launcher.ico");
