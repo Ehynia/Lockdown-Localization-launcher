@@ -5,6 +5,12 @@ using System.Text;
 using System.Collections.Generic;
 using System.Text.RegularExpressions;
 
+[assembly: System.Reflection.AssemblyTitle("Lockdown Localization PSO2 helper")]
+[assembly: System.Reflection.AssemblyProduct("Lockdown Localization")]
+[assembly: System.Reflection.AssemblyDescription("Local PSO2 translation resource installer")]
+[assembly: System.Reflection.AssemblyVersion("1.30.0.0")]
+[assembly: System.Reflection.AssemblyFileVersion("1.30.0.0")]
+
 namespace PSO2NGSRuLauncher {
  internal static class Pso2Cli {
   static readonly string Font = @"win32reboot_na\63\2f73ed72ddda71911ab9020945a949";

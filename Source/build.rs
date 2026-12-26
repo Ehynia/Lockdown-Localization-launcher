@@ -17,7 +17,38 @@ fn main(){
  }
  let icon=PathBuf::from(env::var_os("CARGO_MANIFEST_DIR").unwrap()).join("assets/launcher.ico");
  let rc=out.join("launcher.rc");
- std::fs::write(&rc,format!("101 ICON \"{}\"\n",icon.to_string_lossy().replace('\\',"/"))).unwrap();
+ let version=env!("CARGO_PKG_VERSION");
+ let nums:Vec<_>=version.split('.').map(|x|x.parse::<u16>().expect("numeric version")).collect();
+ assert_eq!(nums.len(),3);
+ let resource=format!(r#"101 ICON "{}"
+1 VERSIONINFO
+FILEVERSION {},{},{},0
+PRODUCTVERSION {},{},{},0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0
+FILEOS 0x40004L
+FILETYPE 0x1L
+FILESUBTYPE 0
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+   VALUE "FileDescription", "Lockdown Localization Launcher\0"
+   VALUE "FileVersion", "{}\0"
+   VALUE "InternalName", "Lockdown_Localization\0"
+   VALUE "OriginalFilename", "Lockdown_Localization.exe\0"
+   VALUE "ProductName", "Lockdown Localization\0"
+   VALUE "ProductVersion", "{}\0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x0409, 1200
+ END
+END
+"#,icon.to_string_lossy().replace('\\',"/"),nums[0],nums[1],nums[2],nums[0],nums[1],nums[2],version,version);
+ std::fs::write(&rc,resource).expect("write Windows icon and version metadata");
  let res=out.join("launcher.res");
  let target=env::var("TARGET").unwrap_or_default();
  let result=if target.ends_with("msvc"){
@@ -26,5 +57,5 @@ fn main(){
   let tool=env::var("WINDRES").unwrap_or_else(|_|"x86_64-w64-mingw32-windres".into());
   Command::new(tool).arg(&rc).args(["-O","coff","-o"]).arg(&res).status()
  };
- if result.is_ok_and(|s|s.success()){println!("cargo:rustc-link-arg={}",res.display())}else{println!("cargo:warning=Icon resource compiler unavailable; default icon used");}
+ if result.is_ok_and(|s|s.success()){println!("cargo:rustc-link-arg={}",res.display())}else{panic!("Windows resource compiler unavailable; cannot build release metadata");}
 }

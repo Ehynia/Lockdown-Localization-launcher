@@ -1,0 +1,72 @@
+name: Build Windows launcher
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'Source/**'
+      - '.github/workflows/build-launcher.yml'
+permissions:
+  contents: read
+  id-token: write
+  attestations: write
+jobs:
+  build:
+    runs-on: windows-2022
+    timeout-minutes: 20
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Build and test Windows x64
+        working-directory: Source
+        shell: cmd
+        run: |
+          @echo on
+          for /f "usebackq tokens=*" %%i in (`"%ProgramFiles(x86)%\Microsoft Visual Studio\Installer\vswhere.exe" -latest -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath`) do set "VSROOT=%%i"
+          if not defined VSROOT exit /b 1
+          call "%VSROOT%\Common7\Tools\VsDevCmd.bat" -arch=amd64
+          if errorlevel 1 exit /b 1
+          rustup default stable-x86_64-pc-windows-msvc
+          if errorlevel 1 exit /b 1
+          rustc --version
+          cargo --version
+          cargo test --locked
+          if errorlevel 1 exit /b 1
+          "%WINDIR%\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /target:exe /platform:x64 /main:Smoke /out:smoke.exe backend\Pso2Engine.cs backend\ArchiveTransaction.cs backend\Pso2Cli.cs tests\Pso2Smoke.cs
+          if errorlevel 1 exit /b 1
+          smoke.exe
+          if errorlevel 1 exit /b 1
+          cargo build --release --locked
+          if errorlevel 1 exit /b 1
+      - name: Package and verify metadata
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force dist, package | Out-Null
+          Copy-Item Source/target/release/lockdown_localization.exe package/Lockdown_Localization.exe
+          $exe = Get-Item package/Lockdown_Localization.exe
+          if ($exe.VersionInfo.ProductName -ne 'Lockdown Localization') { throw 'Incorrect Windows product metadata' }
+          if ($exe.VersionInfo.ProductVersion -ne '1.30.0') { throw 'Incorrect Windows product version' }
+          $hash = (Get-FileHash $exe.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
+          "$hash  Lockdown_Localization.exe" | Set-Content -Encoding ascii package/SHA256.txt
+          @(
+            "Source commit: $env:GITHUB_SHA"
+            "Windows Authenticode: $((Get-AuthenticodeSignature $exe.FullName).Status)"
+            'GitHub signed build provenance is separate from Windows publisher trust.'
+            'Verify: gh attestation verify Lockdown_Localization.exe -R Ehynia/Lockdown-Localization-launcher'
+          ) | Set-Content -Encoding utf8 package/BUILD_INFO.txt
+          Copy-Item package/* dist/
+          Compress-Archive -Path package/* -DestinationPath dist/Lockdown_Localization_v1.30_Windows.zip
+      - name: Attest the executable and ZIP
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6
+        with:
+          subject-path: |
+            dist/Lockdown_Localization.exe
+            dist/Lockdown_Localization_v1.30_Windows.zip
+      - name: Upload Windows build
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: Lockdown-Localization-Windows-1.30
+          path: dist/
+          if-no-files-found: error
